@@ -18,20 +18,20 @@
   rust-jemalloc-sys,
 }: let
   # Latest main branch commit
-  rev = "fde0a71b7f74d2691e4d2b228a781e27c01e8a9f";
-  version = "release-1.2.11-unstable-2026-11-23";
+  rev = "06615d0a9a2c72951c58dbb2e1a6a5130e559af1";
+  version = "release-1.2.11-unstable-2026-12-08";
   src = fetchFromGitHub {
     owner = "calagopus";
     repo = "wings";
     inherit rev;
-    sha256 = "sha256-0HPsrnAQ9bK5vh39o9/V2UApdwCCo2UZs0Y8gFFw5Vk=";
+    sha256 = "sha256-v0klW8D27PvZvcCAY6Mxwzhaqo/YicFhT19Y+hK00jg=";
   };
 in
   rustPlatform.buildRustPackage (finalAttrs: {
     pname = "calagopus-wings-nightly";
     inherit version src;
 
-    cargoHash = "sha256-pFLaiJlsy08/qRm0qzX6O45dvM+1AQ8v+cuOndhUbdk=";
+    cargoHash = "sha256-yo5bmaO6c/TKfGfJo9k4JFHKhufrgC3xHlhyn0quUs0=";
 
     nativeBuildInputs = [
       autoPatchelfHook
