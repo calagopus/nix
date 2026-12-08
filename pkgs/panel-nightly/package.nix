@@ -14,12 +14,12 @@
   sqlite,
   zstd,
 }: let
-  version = "66b52458b8870d83346923badc45a2aea5c96036";
+  version = "54f443cad2a31fe66058acb5e984421c67063ff9";
   src = fetchFromGitHub {
     owner = "calagopus";
     repo = "panel";
     rev = "${version}";
-    sha256 = "sha256-ymPhnBAx4D7naQRDRHOPYfmjeCxMmWG9Ri8iK//Nmdw=";
+    sha256 = "sha256-6MAeaxolO0Q19ikWNbK5ae9tBD9yRhcD98Cbw14CQSQ=";
   };
   frontend = stdenv.mkDerivation (finalAttrs: {
     pname = "calagopus-panel-nightly-frontend";
@@ -36,7 +36,7 @@
     pnpmDeps = fetchPnpmDeps {
       inherit (finalAttrs) pname version src;
       fetcherVersion = 4;
-      hash = "sha256-AQUb2aZnzeblNsqVVwH3wY4+LIw5tqY259A8U+B1Wcc=";
+      hash = "sha256-YWE1qwOYBrxkv3oZD4xlwbOmBhk2q6zueQX29VQBaMo=";
     };
 
     buildPhase = ''
@@ -55,7 +55,7 @@ in
     version = "v${version}";
     inherit src;
 
-    cargoHash = "sha256-H77b/6CxK33cUCy4tQ+8qSBD021CzhHpE9aPLJPkTu4=";
+    cargoHash = "sha256-afA4gPtW5he2tu2hc1PGq0AczN2P2MXPLlPVSQE2nMk=";
     cargoBuildFlags = ["-p" "panel-rs"];
     cargoTestFlags = ["-p" "panel-rs"];
 
