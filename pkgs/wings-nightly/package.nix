@@ -18,13 +18,13 @@
   rust-jemalloc-sys,
 }: let
   # Latest main branch commit
-  rev = "06615d0a9a2c72951c58dbb2e1a6a5130e559af1";
+  rev = "70048b6a49e538d75d06517c798bdfdc12ad7bdd";
   version = "release-1.2.11-unstable-2026-12-08";
   src = fetchFromGitHub {
     owner = "calagopus";
     repo = "wings";
     inherit rev;
-    sha256 = "sha256-v0klW8D27PvZvcCAY6Mxwzhaqo/YicFhT19Y+hK00jg=";
+    sha256 = "sha256-TLDeEM1OoZPGmZ54zJaPxQ/EUAWxC17M5yDNg/cYKVw=";
   };
 in
   rustPlatform.buildRustPackage (finalAttrs: {
