@@ -14,12 +14,12 @@
   sqlite,
   zstd,
 }: let
-  version = "8854301d4d51aa776e11398712960d06d2bf9bd6";
+  version = "65a90e03d1f54de3d577ae91ccb59a7b1ea07663";
   src = fetchFromGitHub {
     owner = "calagopus";
     repo = "panel";
     rev = "${version}";
-    sha256 = "sha256-mt+3qgvQNja4X0DS9NtlYnYpsHRpnhYuHKCN6sEywek=";
+    sha256 = "sha256-l3Hq6jlyCOWttyrH+hcyJNmOfuKXqsjFUld20mz2pZQ=";
   };
   frontend = stdenv.mkDerivation (finalAttrs: {
     pname = "calagopus-panel-nightly-frontend";
