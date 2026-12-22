@@ -10,20 +10,20 @@
   pkg-config,
   rust-jemalloc-sys,
 }: let
-  rev = "093e966a324de2d74dcbde2613a5627006242f1c";
-  version = "release-1.2.5-unstable-2026-12-08";
+  rev = "2f23258d04ac0b1bfaf61170f2ba64858d11050c";
+  version = "release-1.2.5-unstable-2026-12-22";
   src = fetchFromGitHub {
     owner = "calagopus";
     repo = "db-agent";
     inherit rev;
-    hash = "sha256-/dNaAX/ptqiTOAmzfLhEBxTpOepVAiZivwk/jFfJzjU=";
+    hash = "sha256-0gYEvKZa4ZoOaDRV2x67iGciPfLL9kL8b0vfzIdhjbg=";
   };
 in
   rustPlatform.buildRustPackage (finalAttrs: {
     pname = "calagopus-db-agent-nightly";
     inherit version src;
 
-    cargoHash = "sha256-Yc3+Jnjv/jVlcETDrNvfeZhtOk6pNNT07+1yjAiBJmk=";
+    cargoHash = "sha256-CA2yP7Z4oxko4hfP3zkcg3Pf0ClE6x9mUoCIQB02og4=";
 
     # zlib-ng is built from source
     nativeBuildInputs = [
