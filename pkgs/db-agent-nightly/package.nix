@@ -10,13 +10,13 @@
   pkg-config,
   rust-jemalloc-sys,
 }: let
-  rev = "0f991ed25f6575ceba83baa9a7c0b01f548e474c";
-  version = "release-1.2.5-unstable-2026-12-27";
+  rev = "de324c8010b90b9284ee0f0a0c864a4ecdf5c65d";
+  version = "release-1.2.5-unstable-2026-12-31";
   src = fetchFromGitHub {
     owner = "calagopus";
     repo = "db-agent";
     inherit rev;
-    hash = "sha256-CYKb1zfdrey71hq7UZaQJawetz/tAVYgwOBhlaPg0qU=";
+    hash = "sha256-zzkrlK+pdypg0MrsclIzhw2QRo67dxrc1hNaH5wkeas=";
   };
 in
   rustPlatform.buildRustPackage (finalAttrs: {
